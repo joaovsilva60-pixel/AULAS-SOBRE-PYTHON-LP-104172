@@ -1,0 +1,15 @@
+/*ZERAR CONFIGURAÇÃO DO NAVEGADOR*/
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family:'AREAL' ;
+    font-size: 50px;
+        color :black
+}
+
+h1{
+    color: blue;
