@@ -13,3 +13,24 @@ body{
 
 h1{
     color: blue;
+}
+
+p{
+    margin: 20px; 
+    color: red;
+    font-family: 'Gigi';
+}
+a{
+    display: block;
+    color:red;
+    text-decoration: none;
+    margin:5px;
+    <a href="index."><\a>
+}
+    <\button>
+button{
+    display: block;
+    margin: 20px;
+    color: aliceblue;
+
+    background-image: url (https://i.pinimg . com / originals /d9)
